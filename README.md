@@ -145,7 +145,7 @@ In short: **the function to read, the macros to analyze and to edit in bulk.**
 
 Save the workbook as **Excel Macro-Enabled Workbook (`.xlsm`)**, or the code is lost.
 
-**Try it first without installing anything:** download [`example/comments-example.xlsm`](example/comments-example.xlsm). It has invented data, threaded comments with replies, notes, every tool already in use, the PivotTable and the test module. Excel will ask you to enable macros.
+**Try it first without installing anything:** download [`example/comments-example.xlsm`](example/comments-example.xlsm). It has invented data, threaded comments with replies, notes, every tool already in use, the PivotTable and the test module. Because the file comes from the internet, Windows blocks its macros. Before opening it, right-click the file, open **Properties**, tick **Unblock** and click OK. Excel will then ask you to enable macros.
 
 ---
 

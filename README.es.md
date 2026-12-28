@@ -147,7 +147,7 @@ En una línea: **la función para leer, las macros para analizar y para editar e
 
 Guardá el libro como **Libro de Excel habilitado para macros (`.xlsm`)**, o el código se pierde.
 
-**Probalo antes sin instalar nada:** descargá [`example/comments-example.xlsm`](example/comments-example.xlsm). Tiene datos inventados, comentarios en hilo con respuestas, notas, todas las herramientas funcionando, la tabla dinámica y el módulo de pruebas. Excel te va a pedir que habilites las macros.
+**Probalo antes sin instalar nada:** descargá [`example/comments-example.xlsm`](example/comments-example.xlsm). Tiene datos inventados, comentarios en hilo con respuestas, notas, todas las herramientas funcionando, la tabla dinámica y el módulo de pruebas. Como el archivo viene de internet, Windows bloquea sus macros. Antes de abrirlo, hacé clic derecho sobre el archivo, entrá a **Propiedades**, tildá **Desbloquear** y aceptá. Después, Excel te va a pedir que habilites las macros.
 
 ---
 
